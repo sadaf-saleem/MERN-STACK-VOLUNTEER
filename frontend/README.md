@@ -1,16 +1,92 @@
-# React + Vite
+# Volunteer Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack web application designed to simplify volunteer management and coordination through a user-friendly interface and backend API.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**Frontend**
 
-## React Compiler
+* React.js
+* Vite
+* React Router
+* Axios
+* React Icons
+* React Toastify
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Backend**
 
-## Expanding the ESLint configuration
+* Node.js
+* Express.js
+* MongoDB
+* Mongoose
+* REST API
+* Axios
+* CORS
+* dotenv
+* Validator
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Structure
+
+```text
+Volunteer-Management-System/
+├── backend/
+│   ├── controllers/
+│   ├── database/
+│   │   └── dbConnection.js
+│   ├── models/
+│   ├── router/
+│   ├── index.js
+│   └── server.js
+│
+└── frontend/
+    ├── public/
+    ├── src/
+    ├── index.html
+    └── package.json
+```
+
+## Key Features
+
+* Volunteer management
+* User-friendly interface
+* Frontend and backend integration
+* MongoDB database connectivity
+* API-based communication
+
+## Installation
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/sadaf-saleem/MERN-STACK-VOLUNTEER.git
+```
+
+**2. Install frontend dependencies**
+
+```bash
+cd MERN-STACK-VOLUNTEER/frontend
+npm install
+npm run dev
+```
+
+**3. Install backend dependencies**
+
+Open another terminal:
+
+```bash
+cd MERN-STACK-VOLUNTEER/backend
+npm install
+npm run dev
+```
+
+Configure the required environment variables in a `.env` file before starting the backend.
+
+## Project Type
+
+Full Stack Web Application (MERN Stack)
+
+## Author
+
+**Sadaf Saleem**
+
+[GitHub Profile](https://github.com/sadaf-saleem)
